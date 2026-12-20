@@ -24,4 +24,4 @@ jobs:
           python-version: "3.13"
           cache: pip
       - run: pip install -r requirements.txt
-      - uses: zeroonething/qedseal@659260a2bbccc5e7999f0d0104c0d2e287adfeab # 0.3.0 before release
+      - uses: zeroonething/qedseal@v0
