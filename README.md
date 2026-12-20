@@ -21,6 +21,6 @@ To try it locally
 
 ```sh
 python3 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt qedseal "qedseal-python[all]"
+pip install -r requirements.txt qedseal-cli "qedseal-python[all]"
 qedseal run
 ```
