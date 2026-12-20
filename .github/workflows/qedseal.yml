@@ -1,0 +1,27 @@
+name: qedseal
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write # the QEDseal comment
+  id-token: write # Sigstore keyless signing
+
+jobs:
+  qedseal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0 # QEDseal compares the change with its base
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: zeroonething/qedseal@659260a2bbccc5e7999f0d0104c0d2e287adfeab # 0.3.0 before release

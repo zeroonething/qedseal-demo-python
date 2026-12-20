@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "adapter": {
+    "id": "python",
+    "command": [
+      "python3",
+      "-P",
+      "-m",
+      "qedseal_python"
+    ]
+  },
+  "baseRef": "main",
+  "settings": {
+    "seed": 42,
+    "numRuns": 200,
+    "mutationThreshold": 80,
+    "stepTimeoutMs": 300000
+  },
+  "trustedKeys": [],
+  "trustedIdentities": [
+    {
+      "role": "receipt",
+      "issuer": "https://token.actions.githubusercontent.com",
+      "identity": "https://github.com/zeroonething/qedseal-demo-python/.github/workflows/qedseal.yml"
+    }
+  ],
+  "verify": {
+    "installCommand": [
+      "python3",
+      "-m",
+      "pip",
+      "install",
+      "-r",
+      "requirements.txt"
+    ]
+  },
+  "adapterConfig": {
+    "lintCommand": [
+      "python",
+      "-m",
+      "ruff",
+      "check"
+    ],
+    "pythonPath": [
+      "src",
+      "."
+    ],
+    "testCommand": [
+      "python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "typeCommand": [
+      "python",
+      "-m",
+      "mypy"
+    ]
+  }
+}
