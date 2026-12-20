@@ -16,4 +16,6 @@ def apply_discount(price_cents: int, percent: int) -> int:
     if price_cents < 0:
         raise ValueError("negative price")
     rate = clamp(percent, 0, 100)
-    return price_cents - (price_cents * rate + 50) // 100
+    # Half up: add half a cent before the floor division.
+    discount = (price_cents * rate + 50) // 100
+    return price_cents - discount
