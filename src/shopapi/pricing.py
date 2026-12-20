@@ -15,5 +15,5 @@ def apply_discount(price_cents: int, percent: int) -> int:
     """
     if price_cents < 0:
         raise ValueError("negative price")
-    rate = clamp(percent, 0, 100)
+    rate = clamp(percent, 0, 90)
     return price_cents - (price_cents * rate + 50) // 100
