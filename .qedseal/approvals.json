@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "approvals": [
+    {
+      "specFile": "src/shopapi/pricing.qed.py",
+      "specHash": "b6d80e060005dbeb3acf84a5ad8d69c42364a70dd1562872d76ed5ba482d0c3a",
+      "approvedAt": "2026-12-20T17:53:36Z",
+      "kind": "signed",
+      "approver": "ed25519:1bdebc3928b0af99",
+      "signature": "1GQx4qO/2kDTMabzuu9Y4EA5M2ZLHnoY2k1awDESzsoA/xGddvIUhBwgQw9ZObQuyHo8lRQaOHJLNQgl8lh7BQ=="
+    }
+  ]
+}
