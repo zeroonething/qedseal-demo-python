@@ -12,10 +12,10 @@ one comment with each changed function's tier and spec label, and the check
 fails when a change weakens tests or specs. `main` requires that check, so such
 a pull request can't be merged.
 
-The spec here is not approved by a human, so claims stop at T1/S1. A person
-approves it in their own terminal with `qedseal spec approve
-src/shopapi/pricing.qed.py`, and from then on changes to these functions get T2
-(properties and mutation testing) and, for `clamp`, T4.
+The spec is approved and signed by a human (S3), so changes to these functions
+get T2 (properties and mutation testing), and `clamp` also gets T4. See pull
+request #6, where `clamp` reads `T4/S3 (T3 not run)` and `apply_discount`
+`T2/S3`. Pull request #2 shows what happens when a change skips a test.
 
 To try it locally
 
