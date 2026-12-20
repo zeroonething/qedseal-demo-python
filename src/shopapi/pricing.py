@@ -5,7 +5,9 @@ def clamp(x: int, lo: int, hi: int) -> int:
     """Restrict x to [lo, hi]. An empty range (lo > hi) is a ValueError."""
     if lo > hi:
         raise ValueError("empty range")
-    return max(lo, min(x, hi))
+    if x < lo:
+        return lo
+    return min(x, hi)
 
 
 def apply_discount(price_cents: int, percent: int) -> int:
@@ -16,4 +18,6 @@ def apply_discount(price_cents: int, percent: int) -> int:
     if price_cents < 0:
         raise ValueError("negative price")
     rate = clamp(percent, 0, 100)
-    return price_cents - (price_cents * rate + 50) // 100
+    # Half up: add half a cent before the floor division.
+    discount = (price_cents * rate + 50) // 100
+    return price_cents - discount
