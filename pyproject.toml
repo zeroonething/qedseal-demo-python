@@ -1,0 +1,18 @@
+[project]
+name = "qedseal-demo-python"
+version = "0.1.0"
+description = "A small FastAPI service checked by QEDseal on every pull request."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.mypy]
+strict = true
+mypy_path = "src"
+files = ["src"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
