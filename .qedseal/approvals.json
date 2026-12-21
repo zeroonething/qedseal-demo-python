@@ -2,12 +2,20 @@
   "version": 1,
   "approvals": [
     {
-      "specFile": "src/shopapi/pricing.qed.py",
-      "specHash": "b6d80e060005dbeb3acf84a5ad8d69c42364a70dd1562872d76ed5ba482d0c3a",
-      "approvedAt": "2026-12-20T17:53:36Z",
+      "specFile": "src/shopapi/pricing.qed.dfy",
+      "specHash": "e9b5652e793c052bab103a679ee4701e5881b832baf3560c53a2d28ee561f01f",
+      "approvedAt": "2026-12-21T04:57:17Z",
       "kind": "signed",
       "approver": "ed25519:1bdebc3928b0af99",
-      "signature": "1GQx4qO/2kDTMabzuu9Y4EA5M2ZLHnoY2k1awDESzsoA/xGddvIUhBwgQw9ZObQuyHo8lRQaOHJLNQgl8lh7BQ=="
+      "signature": "TJTLN4iRSSI3d6DaMcR99a/hci8GM5tTkbJJco/OSNVtP8JI/QKbRqsN4ysS98OdIuUKJJacr7l7HsCPBNfuDg=="
+    },
+    {
+      "specFile": "src/shopapi/pricing.qed.py",
+      "specHash": "0dba26d6ac3d64d48940abc85cf21bca58980a2fe1d91d1bb85f2d96f5c7ccd9",
+      "approvedAt": "2026-12-21T04:57:12Z",
+      "kind": "signed",
+      "approver": "ed25519:1bdebc3928b0af99",
+      "signature": "AXgxU6x9u84gUzOWVsAPaz8PzVgh87RFlrGWKgXVO12mxL+tQfDngVelkMInlcRCLSWNbn0sohrAuozkcn1cCg=="
     }
   ]
 }
