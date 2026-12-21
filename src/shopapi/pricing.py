@@ -5,9 +5,7 @@ def clamp(x: int, lo: int, hi: int) -> int:
     """Restrict x to [lo, hi]. An empty range (lo > hi) is a ValueError."""
     if lo > hi:
         raise ValueError("empty range")
-    if x < lo:
-        return lo
-    return min(x, hi)
+    return max(lo, min(x, hi))
 
 
 def apply_discount(price_cents: int, percent: int) -> int:
